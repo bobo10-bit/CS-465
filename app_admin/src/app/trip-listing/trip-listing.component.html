@@ -1,0 +1,9 @@
+<div>
+  <button (click)="addTrip()" class="btn btn-info">Add Trip</button>
+
+<div class="row g-4">
+  <div *ngFor="let trip of trips" class="col-md-4">
+    <div class="card h-100">
+      <app-trip-card [trip]="trip" class="card-deck mt-2"></app-trip-card>
+  </div>
+</div>
