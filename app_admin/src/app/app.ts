@@ -1,14 +1,16 @@
-import { Component, } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { TripListingComponent } from './trip-listing/trip-listing.component';
+import { NavBarComponent } from './navbar/navbar.component';
 
 @Component({
   selector: 'app-root',
-  imports: [CommonModule, TripListingComponent , RouterOutlet],
+  standalone: true,
+  imports: [CommonModule, RouterOutlet, NavBarComponent],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })
 export class App {
-  title = 'Travlr Getaways Admin!' ;
+  title = 'Travlr Getaways Admin!';
 }
